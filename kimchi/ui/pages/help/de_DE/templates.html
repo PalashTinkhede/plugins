@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <title>Vorlagen</title>
+    <meta charset="UTF-8"/>
+    <link rel="shortcut icon" href="images/logo.ico"/>
+    <link rel="stylesheet" type="text/css" href="../kimchi.css"/>
+  </head>
+  <body>
+    <h1>Vorlagen</h1>
+    <p class="shortdesc">Die Seite Vorlagen zeigt die definierten Vorlagen der virtuellen Maschine an, die zum Erstellen von KVM-Gästen verwendet werden können.</p>
+    <p class="csbody">
+<p xmlns="">Für jede Vorlage werden die folgenden Informationen angezeigt:</p>
+<dl xmlns=""><dlentry>
+<dt>BS</dt>
+<dd>Name des Betriebssystems oder der Verteilung.</dd>
+</dlentry><dlentry>
+<dt>Version</dt>
+<dd>Version des Betriebssystems oder der Verteilung.</dd>
+</dlentry><dlentry>
+<dt>CPUs</dt>
+<dd>Anzahl der Prozessoren, die für die Vorlage definiert sind.</dd>
+</dlentry><dlentry>
+<dt>Speicher</dt>
+<dd>Größe des zuzuordnenden Arbeitsspeichers in MB.</dd>
+</dlentry></dl>
+<p xmlns="">Die folgenden Aktionen können für jede Vorlage ausgewählt werden:</p>
+<ul xmlns="">
+<li>Wählen Sie <uicontrol>Bearbeiten</uicontrol> aus, um die Vorlage zu bearbeiten.</li>
+<li>Wählen Sie <uicontrol>Klonen</uicontrol> aus, um eine Vorlage zu kopieren. </li>
+<li>Wählen Sie <uicontrol>Löschen</uicontrol> aus, um die Vorlage zu löschen.</li>
+</ul>
+<p xmlns="">Um eine Vorlage hinzuzufügen, klicken Sie auf das Symbol <uicontrol>Plus (+)</uicontrol>. </p>
+</p>
+    <h1>Vorlage bearbeiten</h1>
+    <p class="shortdesc">Bearbeiten Sie eine bestehende Vorlage.</p>
+    <p class="csbody">
+<p xmlns="">Für jede Vorlage werden die folgenden Informationen angezeigt: </p>
+<dl xmlns=""><dlentry>
+<dt>Allgemein</dt>
+<dd>Zeigt den Namen, die Anbieterverteilung, die Version, den Speicher sowie den Dateipfad zur ISO-Datei und die Grafikvorgaben an. </dd>
+</dlentry><dlentry>
+<dt>Speicher</dt>
+<dd>Geben Sie die Speicherpoolinformationen für die Vorlage an. </dd>
+</dlentry><dlentry>
+<dt>Schnittstelle</dt>
+<dd>Zeigt die Standardnetzschnittstellen an, die für den KVM-Gast verfügbar sind.
+Sie können mehrere Netze auswählen.</dd>
+</dlentry><dlentry>
+<dt>Prozessor</dt>
+<dd>Geben Sie im Feld <uicontrol>CPU-Anzahl</uicontrol> die Anzahl der Prozessoren an, die für die Vorlage definiert sind. </dd>
+<dd>Wählen Sie aus, dass die CPU-Topologie für jeden Gast manuell definiert werden soll. </dd>
+</dlentry></dl>
+</p>
+    <h1>Vorlage hinzufügen</h1>
+    <p class="shortdesc">Fügen Sie eine Vorlage vom Quellendatenträger hinzu. Sie können für eine nachfolgende Erkennung Ihr eigenes ISO-Image zum Speicherpool 'ISO' hinzufügen.</p>
+    <p class="csbody">
+<p xmlns="">Wählen Sie die Position des Quellendatenträgers aus den folgenden Optionen aus:</p>
+<dl xmlns=""><dlentry>
+<dt>Lokales ISO-Image</dt>
+<dd>Wählen Sie diese Option aus, um Speicherpools nach Installations-ISO-Images zu durchsuchen, die im System verfügbar sind.</dd>
+</dlentry><dlentry>
+<dt>Lokale Imagedatei</dt>
+<dd>Wählen Sie aus, dass ein Pfad zur lokalen Imagedatei angegeben werden soll. </dd>
+</dlentry><dlentry>
+<dt>Fernes ISO-Image</dt>
+<dd>Wählen Sie diese Option aus, um eine ferne Position für ein Installations-ISO-Image anzugeben.</dd>
+</dlentry></dl>
+</p>
+    <h1>Vorlage hinzufügen - ISO-Image</h1>
+    <p class="shortdesc">Fügen Sie eine Vorlage aus einem ISO-Image hinzu. </p>
+    <p class="csbody">
+<p xmlns="">Die im System verfügbaren fernen ISO-Images werden angezeigt. </p>
+<dl xmlns=""><dlentry>
+<dt>BS</dt>
+<dd>Name des Betriebssystems oder der Verteilung.</dd>
+</dlentry><dlentry>
+<dt>Version</dt>
+<dd>Version des Betriebssystems oder der Verteilung.</dd>
+</dlentry><dlentry>
+<dt>Größe</dt>
+<dd>Größe des ISO-Image.</dd>
+</dlentry></dl>
+<p xmlns="">Um eine Vorlage aus einem ISO-Image zu erstellen, wählen Sie aus den folgenden
+Optionen aus:</p>
+<ul xmlns="">
+<li>Wählen Sie ein ISO-Image aus, aus dem Sie eine Vorlage erstellen möchten, und klicken Sie dann auf <uicontrol>Vorlagen aus ausgewähltem ISO erstellen</uicontrol>.</li>
+<li>Wählen Sie <uicontrol>Alle</uicontrol> aus, um eine Vorlage aus jedem aufgelisteten ISO-Image zu erstellen, und klicken Sie dann auf <uicontrol>Vorlagen aus ausgewähltem ISO erstellen</uicontrol>.</li>
+<li>Wenn das ISO-Image, das Sie verwenden möchten, nicht in den Suchergebnissen angezeigt wird, können Sie aus den folgenden Optionen auswählen:<ul>
+<li>Wählen Sie <uicontrol>Ich möchte eine bestimmte ISO-Datei verwenden</uicontrol> aus, um einen Pfad zum ISO-Image anzugeben.</li>
+<li>Klicken Sie auf <uicontrol>Weitere ISOs suchen</uicontrol>, um weitere ISO-Images zu suchen.</li>
+</ul></li>
+</ul>
+</p>
+  </body>
+</html>

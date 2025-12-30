@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <title>Сеть</title>
+    <meta charset="UTF-8"/>
+    <link rel="shortcut icon" href="images/logo.ico"/>
+    <link rel="stylesheet" type="text/css" href="../kimchi.css"/>
+  </head>
+  <body>
+    <h1>Сеть</h1>
+    <p class="shortdesc">На странице Сеть показывается информация о сетевом соединении.</p>
+    <p class="csbody">
+<p xmlns=""><dl><dlentry>
+<dt>Имя сети</dt>
+<dd>Имя сети или <uicontrol>по умолчанию</uicontrol>.</dd>
+</dlentry><dlentry>
+<dt>Состояние</dt>
+<dd>Состояние сети - активная (зеленый) или неактивная (красный). </dd>
+</dlentry><dlentry>
+<dt>Тип сети</dt>
+<dd>Тип сети, например <uicontrol>NAT</uicontrol> (преобразование сетевых адресов).</dd>
+</dlentry><dlentry>
+<dt>Интерфейс</dt>
+<dd>Сетевой интерфейс, например <uicontrol>virbr0</uicontrol> (по умолчанию).</dd>
+</dlentry><dlentry>
+<dt>Адресное пространство</dt>
+<dd>IP-адрес.</dd>
+</dlentry></dl></p>
+<p xmlns="">Доступны следующие действия:<ul>
+<li rev="rev1"><uicontrol>Запустить</uicontrol> - открыть сетевое соединение.</li>
+<li><uicontrol>Остановить</uicontrol> - закрыть сетевое соединение.</li>
+<li><uicontrol>Удалить</uicontrol> - удалить информацию о соединении.</li>
+</ul>Для создания сети щелкните на значке <uicontrol>плюса (+)</uicontrol>.</p>
+</p>
+    <h1>Создание сети</h1>
+    <p class="shortdesc">Создание сети.</p>
+    <p class="csbody">
+<p xmlns=""> <ol>
+<li>Введите имя сети.</li>
+<li>Выберите тип сети. <dl rev="rev1"><dlentry>
+<dt><uicontrol>Изолированный</uicontrol></dt>
+<dd>Изолированный режим. Гостевые системы не могут обмениваться данными с внешними системами.</dd>
+</dlentry><dlentry>
+<dt><uicontrol>NAT</uicontrol></dt>
+<dd>Режим преобразования сетевых адресов. Обмен данными между гостевыми и внешними системами осуществляется через IP-адрес хоста. Внешние системы не могут подключаться к гостевым.</dd>
+</dlentry><dlentry>
+<dt><uicontrol>Через мост</uicontrol></dt>
+<dd>Режим работы через мост. Гостевые системы могут обмениваться данными с внешними системами, и внешние системы могут подключаться к гостевым, как если бы те были физическими системами в сети. В режиме работы через мост необходимо указать дополнительную информацию о целевом расположении и VLAN.</dd>
+</dlentry></dl></li>
+<li>Щелкните на <uicontrol>Создать</uicontrol>.</li>
+</ol> </p>
+</p>
+  </body>
+</html>

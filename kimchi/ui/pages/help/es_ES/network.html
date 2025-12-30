@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <title>Red</title>
+    <meta charset="UTF-8"/>
+    <link rel="shortcut icon" href="images/logo.ico"/>
+    <link rel="stylesheet" type="text/css" href="../kimchi.css"/>
+  </head>
+  <body>
+    <h1>Red</h1>
+    <p class="shortdesc">La página Red muestra información sobre la conexión de red.</p>
+    <p class="csbody">
+<p xmlns=""><dl><dlentry>
+<dt>Nombre de red</dt>
+<dd>Nombre de la red, o <uicontrol>predeterminado</uicontrol>.</dd>
+</dlentry><dlentry>
+<dt>Estado</dt>
+<dd>Estado de la red, activa (verde) o inactiva (rojo). </dd>
+</dlentry><dlentry>
+<dt>Tipo de red</dt>
+<dd>Tipo de red, por ejemplo, <uicontrol>NAT</uicontrol> (conversión de direcciones de red).</dd>
+</dlentry><dlentry>
+<dt>Interfaz</dt>
+<dd>La interfaz de red, por ejemplo, <uicontrol>virbr0</uicontrol> (predeterminada).</dd>
+</dlentry><dlentry>
+<dt>Espacio de direcciones</dt>
+<dd>Dirección IP.</dd>
+</dlentry></dl></p>
+<p xmlns="">Se pueden seleccionar las siguientes acciones:<ul>
+<li rev="rev1">Seleccione <uicontrol>Iniciar</uicontrol> para iniciar la conexión de red.</li>
+<li>Seleccione <uicontrol>Detener</uicontrol> para finalizar la conexión de red.</li>
+<li>Seleccione <uicontrol>Suprimir</uicontrol> para suprimir la información de conexión.</li>
+</ul>Para crear una red, pulse el icono <uicontrol>más (+)</uicontrol>. </p>
+</p>
+    <h1>Crear una red</h1>
+    <p class="shortdesc">Crear una red.</p>
+    <p class="csbody">
+<p xmlns=""> <ol>
+<li>Escriba el nombre de la red.</li>
+<li>Pulse para seleccionar el tipo de red. <dl rev="rev1"><dlentry>
+<dt><uicontrol>Aislada</uicontrol></dt>
+<dd>Modalidad aislada. Los invitados no pueden enviar ni recibir comunicación a sistemas externos o desde ellos.</dd>
+</dlentry><dlentry>
+<dt><uicontrol>NAT</uicontrol></dt>
+<dd>Modalidad de Conversión de direcciones de red. La comunicación de invitados a sistemas externos utiliza la dirección IP del host. Los sistemas externos no pueden iniciar la comunicación con los invitados.</dd>
+</dlentry><dlentry>
+<dt><uicontrol>Puenteada</uicontrol></dt>
+<dd>Modalidad puenteada. Los invitados pueden comunicarse con sistemas externos y ser contactados por sistemas externos como si fueran sistemas físicos en la red. Para la modalidad puenteada, debe especificar información de destino y VLAN adicional.</dd>
+</dlentry></dl></li>
+<li>Pulse <uicontrol>Crear</uicontrol>.</li>
+</ol> </p>
+</p>
+  </body>
+</html>

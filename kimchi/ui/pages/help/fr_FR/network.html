@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <title>Réseau</title>
+    <meta charset="UTF-8"/>
+    <link rel="shortcut icon" href="images/logo.ico"/>
+    <link rel="stylesheet" type="text/css" href="../kimchi.css"/>
+  </head>
+  <body>
+    <h1>Réseau</h1>
+    <p class="shortdesc">La page Réseau affiche des informations sur la connexion réseau.</p>
+    <p class="csbody">
+<p xmlns=""><dl><dlentry>
+<dt>Nom du réseau</dt>
+<dd>Nom du réseau, ou <uicontrol>par défaut</uicontrol>.</dd>
+</dlentry><dlentry>
+<dt>Etat</dt>
+<dd>Etat du réseau, actif (vert) ou inactif (rouge). </dd>
+</dlentry><dlentry>
+<dt>Type de réseau</dt>
+<dd>Type du réseau, par exemple <uicontrol>NAT</uicontrol> (conversion d'adresses réseau).</dd>
+</dlentry><dlentry>
+<dt>Interface</dt>
+<dd>Interface réseau, par exemple <uicontrol>virbr0</uicontrol> (par défaut).</dd>
+</dlentry><dlentry>
+<dt>Espace adresse</dt>
+<dd>Adresse IP.</dd>
+</dlentry></dl></p>
+<p xmlns="">Les actions suivantes peuvent être sélectionnées :<ul>
+<li rev="rev1">Sélectionnez <uicontrol>Démarrer</uicontrol> pour démarrer la connexion au réseau.</li>
+<li>Sélectionnez <uicontrol>Arrêter</uicontrol> pour mettre fin à la connexion au réseau.</li>
+<li>Sélectionnez <uicontrol>Supprimer</uicontrol> pour supprimer les informations de connexion.</li>
+</ul>Pour créer un réseau, cliquez sur l'icône <uicontrol>plus (+)</uicontrol>.</p>
+</p>
+    <h1>Créer un réseau</h1>
+    <p class="shortdesc">Créez un réseau.</p>
+    <p class="csbody">
+<p xmlns=""> <ol>
+<li>Entrez le nom du réseau.</li>
+<li>Cliquez pour sélectionner le type de réseau. <dl rev="rev1"><dlentry>
+<dt><uicontrol>Isolé</uicontrol></dt>
+<dd>Mode isolé. Les invités ne peuvent pas envoyer ni recevoir de communication avec des systèmes externes.</dd>
+</dlentry><dlentry>
+<dt><uicontrol>NAT</uicontrol></dt>
+<dd>Mode de conversion d'adresses réseau. La communication à partir d'invités
+vers des systèmes externes utilise l'adresse IP hôte. Les systèmes externes ne
+peuvent pas initier de communication vers les invités.</dd>
+</dlentry><dlentry>
+<dt><uicontrol>Routé</uicontrol></dt>
+<dd>Mode routé. Les invités peuvent communiquer avec des systèmes externes et
+être contactés par des systèmes externes comme s'il s'agissait de systèmes physiques
+sur le réseau. Pour le mode routé, vous devez spécifier des informations supplémentaires
+sur la destination et le réseau local virtuel.</dd>
+</dlentry></dl></li>
+<li>Cliquez sur <uicontrol>Créer</uicontrol>.</li>
+</ol> </p>
+</p>
+  </body>
+</html>

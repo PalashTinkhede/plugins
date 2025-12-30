@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <title>Almacenamiento</title>
+    <meta charset="UTF-8"/>
+    <link rel="shortcut icon" href="images/logo.ico"/>
+    <link rel="stylesheet" type="text/css" href="../kimchi.css"/>
+  </head>
+  <body>
+    <h1>Almacenamiento</h1>
+    <p class="shortdesc">La página Almacenamiento lista las agrupaciones de almacenamiento disponibles, incluyendo la agrupación de almacenamiento predefinida 'default' e 'ISO'.
+Si desea utilizar su propia ISO, añádala a la vía de acceso de la agrupación de almacenamiento 'ISO'.</p>
+    <p class="csbody">
+<p xmlns="">Se visualiza la siguiente información para cada agrupación de almacenamiento:<dl>
+<dlentry>
+<dt>Nombre</dt>
+<dd>El nombre de la agrupación de almacenamiento. </dd>
+</dlentry><dlentry>
+<dt>% utilizado</dt>
+<dd>Porcentaje de la agrupación de almacenamiento que se está utilizando. </dd>
+</dlentry><dlentry>
+<dt>Estado</dt>
+<dd>Estado de la agrupación de almacenamiento, activa (verde) o inactiva (rojo). </dd>
+</dlentry><dlentry>
+<dt>Ubicación</dt>
+<dd>Vía de acceso de archivo a la ubicación de la agrupación de almacenamiento.</dd>
+</dlentry><dlentry>
+<dt>Tipo</dt>
+<dd>Tipo de agrupación de almacenamiento, por ejemplo, <uicontrol>dir</uicontrol>.</dd>
+</dlentry><dlentry>
+<dt>Capacidad</dt>
+<dd>Cantidad de espacio en la agrupación de almacenamiento.</dd>
+</dlentry><dlentry>
+<dt>Asignado</dt>
+<dd>Cantidad de espacio que ya está asignado en la agrupación de almacenamiento.</dd>
+</dlentry></dl></p>
+<p xmlns="">Se pueden seleccionar las siguientes acciones para cada agrupación de almacenamiento:<ul>
+<li>Seleccione <uicontrol>Activar</uicontrol> para activar la agrupación de almacenamiento para que pueda utilizarse.</li>
+<li>Seleccione <uicontrol>Desactivar</uicontrol> para desactivar una agrupación de almacenamiento activa.</li>
+<li>Seleccione <uicontrol>Añadir volumen</uicontrol> para añadir más volumen a una agrupación de almacenamiento activa. </li>
+<li>Seleccione <uicontrol>No definir</uicontrol> para eliminar una agrupación de almacenamiento inactiva.</li>
+</ul></p>
+<p xmlns="">Para visualizar detalles de volumen de almacenamiento para una agrupación de almacenamiento, pulse la flecha situada en el lado derecho de la fila de agrupación de almacenamiento. Para definir una agrupación de almacenamiento, pulse el icono <uicontrol>más (+)</uicontrol>. </p>
+</p>
+    <h1>Definir una agrupación de almacenamiento</h1>
+    <p class="shortdesc"> Definir una agrupación de almacenamiento.</p>
+    <p class="csbody">
+<p xmlns=""> <ol>
+<li>En el campo <uicontrol>Nombre de agrupación de almacenamiento</uicontrol>, escriba el nombre que se utilizará para identificar la agrupación de almacenamiento.</li>
+<li>En la lista <uicontrol>Tipo de agrupación almacenamiento</uicontrol>, seleccione el tipo: <dl><dlentry>
+<dt><uicontrol>DIR</uicontrol></dt>
+<dd>Especifica una agrupación de directorio. Al seleccionar <uicontrol>DIR</uicontrol>, escriba la <uicontrol>Vía de acceso de almacenamiento</uicontrol> (vía de acceso de archivo a la agrupación de almacenamiento).</dd>
+</dlentry><dlentry>
+<dt><uicontrol>NFS</uicontrol></dt>
+<dd>Especifica una agrupación de sistema de archivos de red. Al seleccionar <uicontrol>NFS</uicontrol>, escriba la dirección <uicontrol>IP de servidor NFS</uicontrol> y <uicontrol>vía de acceso de NFS</uicontrol> (vía de acceso del directorio exportado).</dd>
+</dlentry><dlentry>
+<dt><uicontrol>iSCSI</uicontrol></dt>
+<dd>Especifica una agrupación basada en un destino asignado en un servidor iSCSI.
+Al seleccionar <uicontrol>iSCSI</uicontrol>, escriba la dirección IP del <uicontrol>Servidor iSCSI</uicontrol> y el <uicontrol>Destino</uicontrol> en el servidor iSCSI. Opcionalmente puede seleccionar añadir autenticación iSCSI.</dd>
+</dlentry><dlentry>
+<dt><uicontrol>Lógico</uicontrol></dt>
+<dd>Especifica una agrupación de almacenamiento de volumen lógico. Seleccione la ubicación al dispositivo en <uicontrol>Vía de acceso de dispositivo</uicontrol>.</dd>
+</dlentry><dlentry>
+<dt><uicontrol>Canal de fibra de SCSI</uicontrol></dt>
+<dd>Especifica una agrupación basada en un Canal de fibra SCSI. Seleccione qué adaptador SCSI se utilizará.</dd>
+</dlentry></dl></li>
+<li>Especifique una vía de acceso de almacenamiento para la agrupación de almacenamiento. La vía de acceso de almacenamiento es la ubicación en el sistema de archivos local al que se correlaciona la agrupación.
+La vía de acceso debe ser exclusiva. Si el directorio no existe cuando se crea la agrupación, se creará para el usuario. </li>
+<li>Pulse <uicontrol>Crear</uicontrol>.</li>
+</ol> </p>
+</p>
+    <h1>Añadir volumen</h1>
+    <p class="shortdesc">Añade volumen a una agrupación de almacenamiento. </p>
+    <p class="csbody">
+<dl xmlns=""><dlentry>
+<dt>Captar de URL remoto</dt>
+<dd>Especifica una ubicación de donde descargar el volumen. Por ejemplo: <filepath>https://my-server/fedora22.img</filepath>.</dd>
+</dlentry><dlentry>
+<dt>Cargar un archivo</dt>
+<dd>Especifica una ubicación en su sistema local. </dd>
+</dlentry></dl>
+</p>
+  </body>
+</html>

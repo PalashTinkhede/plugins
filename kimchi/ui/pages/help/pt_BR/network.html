@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <title>Rede</title>
+    <meta charset="UTF-8"/>
+    <link rel="shortcut icon" href="images/logo.ico"/>
+    <link rel="stylesheet" type="text/css" href="../kimchi.css"/>
+  </head>
+  <body>
+    <h1>Rede</h1>
+    <p class="shortdesc">A página Rede exibe informações
+sobre a conexão de rede.</p>
+    <p class="csbody">
+<p xmlns=""><dl><dlentry>
+<dt>Nome da rede</dt>
+<dd>Nome da rede ou <uicontrol>padrão</uicontrol>.</dd>
+</dlentry><dlentry>
+<dt>Estado</dt>
+<dd>Estado da rede, ativo (verde) ou inativo (vermelho). </dd>
+</dlentry><dlentry>
+<dt>Tipo de rede</dt>
+<dd>Tipo de rede, por exemplo, <uicontrol>NAT</uicontrol> (conversão
+de endereço de rede).</dd>
+</dlentry><dlentry>
+<dt>Interface</dt>
+<dd>Interface de rede, por exemplo, <uicontrol>virbr0</uicontrol> (padrão).</dd>
+</dlentry><dlentry>
+<dt>Espaço de endereço</dt>
+<dd>Endereço IP.</dd>
+</dlentry></dl></p>
+<p xmlns="">As ações a seguir podem ser selecionadas:<ul>
+<li rev="rev1">Selecione <uicontrol>Iniciar</uicontrol> para iniciar a conexão
+de rede.</li>
+<li>Selecione <uicontrol>Parar</uicontrol> para terminar a conexão de rede.</li>
+<li>Selecione <uicontrol>Excluir</uicontrol> para excluir as informações
+de conexão.</li>
+</ul>Para criar uma rede, clique no ícone de <uicontrol>mais (+)</uicontrol>.</p>
+</p>
+    <h1>Criar uma rede</h1>
+    <p class="shortdesc">Crie uma rede.</p>
+    <p class="csbody">
+<p xmlns=""> <ol>
+<li>Digite o nome da rede.</li>
+<li>Clique para selecionar o tipo de rede. <dl rev="rev1"><dlentry>
+<dt><uicontrol>Isolado</uicontrol></dt>
+<dd>Modo isolado. Os Máquinas Virtuais não podem enviar ou receber comunicação para
+ou de sistemas externos.</dd>
+</dlentry><dlentry>
+<dt><uicontrol>NAT</uicontrol></dt>
+<dd>Modo de Conversão de Endereço de Rede. A comunicação de Máquinas Virtuais com
+sistemas externos usa o endereço IP do host. Os sistemas externos não podem
+iniciar a comunicação com os Máquinas Virtuais.</dd>
+</dlentry><dlentry>
+<dt><uicontrol>bridged</uicontrol></dt>
+<dd>Modo bridged. Os Máquinas Virtuais podem se comunicar com os sistemas externos e
+ser contatados por sistemas externos como se fossem sistemas físicos
+na rede. Para o modo bridged, devem-se especificar informações adicionais
+de destino e de VLAN.</dd>
+</dlentry></dl></li>
+<li>Clique em <uicontrol>Criar</uicontrol>.</li>
+</ol> </p>
+</p>
+  </body>
+</html>
